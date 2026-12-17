@@ -1,0 +1,52 @@
+<?xml version="1.0" ?>
+<xri version="1.0">
+   <description>
+      <p>SANDBOX - testing only. Not intended for public use. Contents may be broken or removed at any time.</p>
+      <p>Requires PixInsight 1.9.4 or later.</p>
+   </description>
+   <platform os="all" arch="noarch" version="1.9.4:1.9.9">
+      <package fileName="AnotherAstroChannel-20261216-2158.tar.gz" sha1="124172410043709478bcc32733f1319391cdbb20" type="script" releaseDate="20261216">
+         <title>AnotherAstroChannel</title>
+         <description>
+            <p>Installs BlemishRemover 1.71, BlindPlateSolver 1.19, ContrastCLAHE 1.88, ContrastZone 1.83, NarrowbandNormalizationV2 2.33, Neutralize 1.67, SCNRPro 1.51, SHOColorization 1.19, Saturation 1.98, SimpleStretch 1.60, StarManagementAI 1.31 under Script &gt; AnotherAstroChannel.</p>
+         </description>
+      </package>
+   </platform>
+   <platform os="linux" arch="x64" version="1.9.4:1.9.9">
+      <package fileName="AnotherAstroChannel-engine-linux-20261216-2158.tar.gz" sha1="46a32941f60d77bc9737a9b7bb6170fc2093e713" type="script" releaseDate="20261216">
+         <title>AnotherAstroChannel: AI engine for Linux</title>
+         <description>
+            <p>The program the AI scripts of AnotherAstroChannel run their models with, on ONNX Runtime (Microsoft). Installed beside the scripts; the licences are in shared/engine/licenses.</p>
+            <p>It runs on the processor only; a graphics card is not used. It needs glibc 2.27 or newer.</p>
+            <p>A test version: this engine has not yet been run on this system.</p>
+         </description>
+      </package>
+   </platform>
+   <platform os="macosx" arch="arm64" version="1.9.4:1.9.9">
+      <package fileName="AnotherAstroChannel-engine-macos-20261216-2158.tar.gz" sha1="53aef6734bbb927c65a2818f6bc3ce54ccc37d8a" type="script" releaseDate="20261216">
+         <title>AnotherAstroChannel: AI engine for Mac (Apple chips)</title>
+         <description>
+            <p>The program the AI scripts of AnotherAstroChannel run their models with, on ONNX Runtime (Microsoft). Installed beside the scripts; the licences are in shared/engine/licenses.</p>
+            <p>It needs a Mac with an Apple chip and macOS 14 or newer.</p>
+            <p>A test version: this engine has not yet been run on this system.</p>
+         </description>
+      </package>
+   </platform>
+   <platform os="windows" arch="x64" version="1.9.4:1.9.9">
+      <package fileName="AnotherAstroChannel-engine-windows-20261216-2158.tar.gz" sha1="c9ad76794cad4155a52be7bf2b97b9b319f92e3f" type="script" releaseDate="20261216">
+         <title>AnotherAstroChannel: AI engine for Windows</title>
+         <description>
+            <p>The program the AI scripts of AnotherAstroChannel run their models with, on ONNX Runtime and DirectML (Microsoft). Installed beside the scripts; the licences are in shared/engine/licenses.</p>
+         </description>
+      </package>
+   </platform>
+   <platform os="all" arch="noarch" version="1.8.0:1.9.3">
+      <package fileName="AnotherAstroChannel-needs-PixInsight-1.9.4.tar.gz" sha1="8fb17268e71e26644d6e2ddef599bb87c0ebe980" type="script" releaseDate="20261215">
+         <title>AnotherAstroChannel: needs PixInsight 1.9.4 or later</title>
+         <description>
+            <p>The scripts in this repository need PixInsight 1.9.4 or later, the first version with the JavaScript engine they are written for. This PixInsight is older, so they are not offered to it.</p>
+            <p>Install PixInsight 1.9.4 or later from pixinsight.com, then check for updates again. This entry installs only a short text note.</p>
+         </description>
+      </package>
+   </platform>
+</xri>
