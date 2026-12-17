@@ -5,10 +5,10 @@
       <p>Requires PixInsight 1.9.4 or later.</p>
    </description>
    <platform os="all" arch="noarch" version="1.9.4:1.9.9">
-      <package fileName="AnotherAstroChannel-20261216-2316.tar.gz" sha1="be05db282aadd85ee93263a98264f177a157d34b" type="script" releaseDate="20261216">
+      <package fileName="AnotherAstroChannel-20261217-1311.tar.gz" sha1="509fe975ed12e34fb8acd4f423a7e7de265d792e" type="script" releaseDate="20261217">
          <title>AnotherAstroChannel</title>
          <description>
-            <p>Installs BlemishRemover 1.71, BlindPlateSolver 1.19, ContrastCLAHE 1.88, ContrastZone 1.83, NarrowbandNormalizationV2 2.33, Neutralize 1.67, SCNRPro 1.51, SHOColorization 1.19, Saturation 1.98, SimpleStretch 1.61, StarManagementAI 1.32 under Script &gt; AnotherAstroChannel.</p>
+            <p>Installs BlemishRemover 1.71, BlindPlateSolver 1.19, ContrastCLAHE 1.88, ContrastZone 1.84, NarrowbandNormalizationV2 2.33, Neutralize 1.67, SCNRPro 1.51, SHOColorization 1.19, Saturation 1.98, SimpleStretch 1.61, StarManagementAI 1.32 under Script &gt; AnotherAstroChannel.</p>
          </description>
       </package>
    </platform>
